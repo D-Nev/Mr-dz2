@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mr-dz2", "Mr-dz2\Mr-dz2.csproj", "{2A669503-1EC0-4E12-B0D7-D480281049C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Server", "Server\Server.csproj", "{E3145F80-05C7-4716-8673-201D02FF41BD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{754FC069-D67B-A9D7-50A1-8D1CA196D8F1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2A669503-1EC0-4E12-B0D7-D480281049C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A669503-1EC0-4E12-B0D7-D480281049C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A669503-1EC0-4E12-B0D7-D480281049C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A669503-1EC0-4E12-B0D7-D480281049C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E3145F80-05C7-4716-8673-201D02FF41BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E3145F80-05C7-4716-8673-201D02FF41BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E3145F80-05C7-4716-8673-201D02FF41BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E3145F80-05C7-4716-8673-201D02FF41BD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5AE3B335-17C0-4675-BD05-44E29F79CFC6}
+	EndGlobalSection
+EndGlobal
